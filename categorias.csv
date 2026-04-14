@@ -1,0 +1,53 @@
+Valor,Tipo,Categoria_L2,Tipo de conta
+Debit,Estilo de vida,Assinatura,Todos
+Debit,Estilo de vida,Associa��o,Todos
+Debit,Estilo de vida,Bares / Restaurantes,Todos
+Credit,Renda,Renda adicional ,Conta Corrente
+Debit,Prioridade financeira,Cart�o de d�bito,Todos
+Debit,Estilo de vida,Compras,Todos
+Debit,Gastos essenciais,Contas residenciais,Todos
+Debit,Gastos essenciais,Crian�as,Todos
+Debit,Estilo de vida,Cuidados pessoais,Todos
+Credit,Renda,Dep�sito,Conta Corrente
+Credit,Renda,Rendimento,Conta Corrente
+Debit,Prioridade financeira,Educa��o,Todos
+Credit,Renda,Recebimento de empr�stimo,Todos
+Debit,Prioridade financeira,Pagamento de empr�stimo,Todos
+All,Transfer�ncia,Estorno transfer�ncia,Conta corrente
+Debit,Estilo de vida,Impostos,Todos
+Debit,Prioridade financeira,Aplica��o em investimento,Todos
+Debit,Prioridade financeira,"Juros, IOF e Multa",Todos
+Debit,Estilo de vida,Lazer,Todos
+Debit,Gastos essenciais,Mercado,Todos
+Debit,Gastos essenciais,Moradia,Todos
+Debit,Prioridade financeira,Multa ,Todos
+Credit,Renda,Outras rendas,Conta Corrente
+Credit,Renda,Outras transa��es de cr�dito,Conta Corrente
+All,Transfer�ncia,Outras transfer�ncias,Conta corrente
+Other,Outros,Outros,Todos
+Debit,Prioridade financeira,Outros servi�os financeiros,Todos
+All,Outros,Pagamento de cart�o,Todos
+Debit,Prioridade financeira,Pagamento de conta,Todos
+Debit,Estilo de vida,Pets,Todos
+Debit,Prioridade financeira,Seguro social,Todos
+Credit,Renda,Reembolso,Conta Corrente
+Credit,Renda,Renda ativa,Conta Corrente
+Debit,Outros,Saque,Conta corrente
+Debit,Gastos essenciais,Sa�de,Todos
+Debit,Prioridade financeira,Seguros,Todos
+Debit,Estilo de vida,Servi�os,Todos
+Debit,Prioridade financeira,Taxas banc�rias,Todos
+All,Outros,Transa��o devolvida,Todos
+All,Transfer�ncia,Transfer�ncia de mesma titularidade,Conta corrente
+All,Transfer�ncia,Transfer�ncia DOC,Conta corrente
+All,Transfer�ncia,Transfer�ncia PIX,Conta corrente
+All,Transfer�ncia,Transfer�ncia TED,Conta corrente
+Debit,Gastos essenciais,Transporte p�blico,Todos
+Debit,Estilo de vida,Mobilidade,Todos
+Debit,Estilo de vida,Viagem,Todos
+Credit ,Renda,Resgate de investimento,Conta corrente
+Debit,Prioridade financeira,Pagamento de outros produtos financeiros,Todos
+Credit ,Renda,Recebimento de outros produtos financeiros ,Todos
+Debit,Prioridade financeira,Pagamento de financiamento,Todos
+Credit ,Renda,Recebimento de financiamento ,Conta Corrente
+All,Outros,Opera��es banc�rias passivas,Conta Corrente
